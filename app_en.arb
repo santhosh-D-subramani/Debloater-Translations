@@ -1,0 +1,287 @@
+{
+  "@@locale": "en",
+  "appTitle": "System App remover",
+    "devName":"Santhosh Subramani",
+  "@_UNIVERSAL": {},
+  "ok": "Ok",
+  "cancel": "Cancel",
+   "processing": "Processing",
+  "delete": "Delete",
+  "run": "Run",
+  "continueAction": "Continue",
+  "restore": "Restore",
+  "disable": "Disable",
+  "keepDataUninstall": "Uninstall While keeping its data",
+  "uninstall": "Uninstall",
+
+  "monthly":"monthly",
+  "subscriptions":"Subscriptions",
+  "yearly":"yearly",
+  "year":"year",
+  "months":"months",
+  "month":"month",
+  "termsAndConditions":"Terms And Conditions",
+  "privacyPolicy":"Privacy Policy",
+
+  "@_ADBLOCK_DETECTED": {},
+  "adBlockTitle": "AdBlocker Detected",
+  "adBlockContentTitle": "Please turn off adBlocker",
+  "adBlockContentSubtitle": "Check if you have any adblock DNS in system settings-> Network & Internet -> Private Dns \n Remove if you find anything related to Ad Blocking",
+
+  "@_PAYWALL": {},
+  "premiumUserDialog":"You are already a premium user!",
+  "proTitle": "Pro",
+  "benefitOne": "No Ads in entire app",
+  "benefitTwo": "It supports the development very much",
+  "footerText": "A purchase will be applied to your account upon confirmation of the amount selected. Subscriptions will automatically renew unless cancelled within 24 hours of end of current period. You can cancel anytime using your account settings.",
+  "restorePurchases": "Restore Purchases",
+  "firstSubscriptionOne": "1",
+  "firstSubscriptionYear": "Year",
+  "secondSubscriptionOne": "6",
+  "secondSubscriptionYear": "months",
+  "thirdSubscriptionOne": "1",
+  "thirdSubscriptionYear": "month",
+  "@_PURCHASE_VERIFY_DIALOG": {},
+  "purchaseTitle": "Purchase Done ?",
+  "purchaseSubtitle": "If purchase is completed click OK to restart the app,\n CANCEL if didn't purchased",
+
+  "@_SPLASH_PAGE": {},
+  "shizukuNotRunningWarning": "Shizuku Not Running, Go start it with Wireless Debugging",
+  "shizukuPermissionNotGrantedWarning":" Shizuku Permission Not Granted",
+  "grantShizukuPermissionButton": "Grant Permission",
+  "@shizukuNotInstalledWarning": {
+    "description": "Text shown in center on Splash Screen if user did not installed shizuku app."
+  },
+  "shizukuNotInstalledGuide": "Step-By-Step Guide",
+  "@shizukuNotInstalledGuide": {
+    "description": "Guide Button shown in center on Splash Screen redirects to guide of shizuku if user did not installed shizuku app."
+  },
+  "openShizukuButton": "Open Shizuku",
+  "shizukuNotInstalledWarning": "You cannot uninstall system apps without this app",
+  "installShizukuLaterButton": "install later",
+
+  "@_ONBOARDING_PAGE":{},
+  "uninstallBloatwareMessage": "Uninstall Bloatware from Your device",
+  "removeBloatwaresTitle": "Remove Bloatwares",
+  "removeBloatwaresSubtitle": "Remove bloatware and unwanted apps with working Workaround.",
+  "noComputerNeededTitle": "No Computer Needed",
+  "noComputerNeededSubtitle": "All operations run directly on your phone If you are Android 11+",
+  "noRootRequiredTitle": "No Root Required",
+  "noRootRequiredSubtitle": "Safe and easy to use without rooting your device",
+  "trustedHelperAppTitle": "Trusted Helper App",
+  "trustedHelperAppSubtitle": "Uses Shizuku, a trusted helper app from Google Play",
+  "getStartedButton": "Get Started",
+
+  "@_ONBOARDING_PAGE_2": {},
+  "whyShizukuWorksTitle": "Why Shizuku Works",
+  "safeWorkaroundTitle": "Safe Workaround",
+  "safeWorkaroundSubtitle": "Shizuku lets us remove bloatware without risky root access.",
+  "fullControlTitle": "Full Control",
+  "fullControlSubtitle": "You’re in full control of permissions and can revoke anytime.",
+  "openSourceTitle": "Open Source",
+  "openSourceSubtitle": "Shizuku is open source and community trusted.",
+  "understoodLetsGoButton": "Understood lets go",
+  "@_INITIAL_WARNING_BOTTOM_SHEET": {},
+  "warningTitle": "Warning",
+  "warningFirstItemTitle": "TURN ON mobile data, bluetooth, Hotspot, Location BEFORE UNINSTALLING ANY SYSTEM APPS",
+  "warningFirstItemSubtitle": "some apps you delete other than from recommended might bug these system features",
+  "warningSecondItemTitle": "BACKUP Apps data before you uninstall them",
+  "warningSecondItemSubtitle": "Backup important data from apps before you uninstalling them",
+  "warningThirdItemTitle": "No need to delete all system apps bro",
+  "warningThirdItemSubtitle": "There might me many system apps in your device, but Deleting all won't result in performance boost",
+  "warningFooterItemTitle": "Im not responsible for your Data loss/ You Break your OS deleting any important system app.",
+  "warningFooterItemSubtitle": "Don't get scared, Just be Careful !!",
+
+  "@_HOME_PAGE": {},
+  "homeScreenTitle": "Apps",
+  "homeScreenRecommendedTitle": "Recommended",
+  "homeScreenAdvancedTitle": "Advanced",
+  "homeScreenExpertTitle": "Expert",
+  "homeScreenUnsafeTitle": "Unsafe",
+  "homeScreenWontUninstallTitle": "Wont Uninstall",
+  "homeScreenUnknownTitle": "Unknown",
+  "homeScreenSelected": "selected",
+
+  "@_ANALYSE_PAGE": {},
+  "analyseTitle": "Analyse",
+  "analyseStillInDeviceTitle": "Still In Device",
+  "analyseSelectPrefixHint": "Select Prefix",
+  "analyseUninstalledAppsTitle": "Restore Uninstalled Apps",
+  "analyseRestoreAllTitle": "Restore All",
+
+  "@SETTINGS_PAGE": {},
+  "settingsTitle": "Settings",
+  "noAdsBanner": "No Ads",
+ "noAdsTitle1": "1 Month",
+ "noAdsSubTitle1": "All Ads will be disabled for subscription period",
+  "noAdsTitle2": "1 Year",
+ "noAdsPurchaseButton": "Purchase",
+  "aboutSectionTitle": "About",
+  "aboutSectionHelpTitle": "Youtube Tutorial",
+  "aboutSectionHelpSiteTitle":"Faq site",
+  "aboutSectionSubmitFeedback": "Submit Feedback",
+  "aboutSectionGithubRepository": "Github Repository",
+  "aboutSectionDiscord": "Discord",
+  "aboutSectionNotice": "If any issues occur within app please report it via the Github repository / Discord support, when submitting an issue, be sure to give logs and optionally screenshots",
+  "generalSectionTitle": "General",
+  "generalSectionDisplay": "Display",
+  "generalSectionAppIcon": "App Icon",
+  "generalSectionLanguage": "Language",
+
+
+  "@_ABOUT_PAGE": {},
+  "aboutPageVersion": "version {version}",
+  "@aboutPageVersion": {
+    "description": "version of app without build number",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutPageDevelopersTitle": "Developers",
+  "aboutPageSponsorsTitle": "Sponsors",
+
+  "@_CHANGELOG_PAGE": {},
+  "changelogTitle": "Changelog",
+
+  "@_DISPLAY_PAGE": {},
+  "displayTitle": "Display",
+  "displayAppearance": "Appearance",
+  "displayPureDarkMode": "Pure Dark Mode",
+  "displaySystemMode": "System",
+  "displayLightMode": "Light",
+  "displayDarkMode": "Dark",
+
+  "donateSectionTitle": "Donations",
+  "donateSectionFirstItemTitle": "Show Your Support",
+  "donateSectionSecondItemTitle": "Name in Sponsors Panel",
+  "donateSectionFirstItemSubTitle": "Show your support by donating!, if you cant donate, share my app to your friends \uD83D\uDE0A",
+  "donateSectionSecondItemSubTitle": "Your name will be displayed in about page as sponsor",
+  "donateButton": "Donate",
+  "logSectionTitle": "Logs: {count}",
+  "@logSectionTitle": {
+    "description": "log count of app",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "viewLogsTitle": "View Logs",
+
+  "@_LANGUAGE_PAGE": {},
+  "languageTitle": "Languages",
+
+  "@_APP_ICON_PAGE": {},
+  "appIconTitle": "Change App Icon",
+  "appIconNotSupported": "Changing the icon is not supported on this device",
+
+  "@_HISTORY_PAGE": {},
+  "historyTitle": "History",
+  "@historyTitle": {
+    "description": "history page title"
+  },
+  "noHistoryAvailable": "No history available",
+  "clearAllHistoryTitle": "Delete All History",
+  "clearAllHistoryContent": "Are you sure you want to delete all history?",
+
+  "@_UTILS": {},
+    "shizukuNotInstalledSnackBar": "Shizuku is not installed",
+  "shizukuNotRunningToast": "Shizuku not running, opening Shizuku",
+  "shizukuPermissionNotGrantedToast": "Shizuku permission not granted, opening Shizuku",
+
+  "finish": "Finish",
+  "next": "Next",
+  "tutorialText1": "- Long Press to select apps\n- You can click Delete (bin icon) to uninstall them",
+  "tutorialText2": "- Click on right arrow ( → ) to Uninstall that particular app\n- Click Run to Uninstall all Apps you Selected",
+  "tutorialText3": "- You have 3 Options:\n1. Uninstall:  uninstalls the app\n2. Uninstall while keeping its data: this option deletes the app while keeping the data of app\n3. Disable : some apps wont uninstall, use this to disable it",
+  "tutorialText4": "- Restore Uninstalled Apps:\n- click on Restore All to restore all uninstalled apps\n- click restore in individual app item to restore that particular app",
+
+  "home": "Home",
+  "all": "All",
+  "searchApps": "Search apps",
+  "error": "Error",
+  "unknownError": "Unknown error",
+
+  "restoringApp": "Restoring {appName}...",
+  "@restoringApp": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      }
+    }
+  },
+  "successfullyRestored": "Successfully restored {appName}",
+  "@successfullyRestored": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      }
+    }
+  },
+  "failedToRestore": "Failed to restore {appName}",
+  "@failedToRestore": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      }
+    }
+  },
+  "noUninstalledAppsToRestore": "No uninstalled apps to restore",
+  "restoringAppsCount": "Restoring {count} app(s)...",
+  "@restoringAppsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "restoreComplete": "Restore complete - Success: {success}, Failed: {fail}",
+  "@restoreComplete": {
+    "placeholders": {
+      "success": {
+        "type": "int"
+      },
+      "fail": {
+        "type": "int"
+      }
+    }
+  },
+  "noUninstalledAppsAvailable": "No uninstalled apps available",
+  "restoreSelected": "Restore Selected",
+
+  "noAppsFoundToUninstall": "No apps found to uninstall",
+  "safelyRestoreDeletedItems": "Safely restore deleted items",
+  "noUninstalledAppsFound": "No uninstalled apps found",
+
+  "aboutAndSupport": "About & Support",
+  "rateAndReview": "Rate & Review",
+  "developer": "Developer",
+  "removeAdsSub": "Remove ads & support development",
+  "debugConfig": "DEBUG CONFIG",
+  "status": "Status",
+  "statusFree": "Free",
+  "statusPremium": "Premium",
+  "enterDebugUserId": "Enter Debug User ID",
+  "logout": "Logout",
+  "userId": "User ID: {id}",
+  "@userId": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+
+  "toolsUsed": "Tools Used",
+
+  "noActivePurchaseFound": "No active purchase found",
+
+  "ignoredString": "Ignore this string!",
+  "@ignoredString": {
+    "translator": {
+      "ignore": true
+    }
+  }
+}
